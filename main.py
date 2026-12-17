@@ -13,8 +13,9 @@ STEEP_HOURS = 16
 
 RECIPE = (
     f"{COFFEE_G}g coarse coffee (raw-sugar size) + {WATER_G}g 20°C water "
-    f"(1:{WATER_G // COFFEE_G}) in jar; stir till wet, cover {STEEP_HOURS}h, "
-    "paper-strain, never squeeze (bitter fines!); dilute 1:1 over ice."
+    f"(1:{WATER_G // COFFEE_G}) in jar; stir 10s, cover {STEEP_HOURS}h, "
+    "paper-strain, never squeeze filter (squeezed fines = bitter); "
+    "dilute 1:1 over ice."
 )
 
 

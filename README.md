@@ -7,7 +7,7 @@ for the make.fun bounty
 
 ## The recipe
 
-> 100g coarse coffee (raw-sugar size) + 800g 20°C water (1:8) in jar; stir till wet, cover 16h, paper-strain, never squeeze (bitter fines!); dilute 1:1 over ice.
+> 100g coarse coffee (raw-sugar size) + 800g 20°C water (1:8) in jar; stir 10s, cover 16h, paper-strain, never squeeze filter (squeezed fines = bitter); dilute 1:1 over ice.
 
 Why it works:
 
@@ -15,8 +15,8 @@ Why it works:
   that fits a 1-litre jar and is easy to scale on a kitchen scale.
 - **Grind cue:** coarse, like raw sugar — big particles extract slowly
   and strain cleanly, so the cup stays sweet instead of muddy.
-- **Repeatable steps:** 20°C water, stir until every ground is wet,
-  cover, steep 16 hours, strain through paper.
+- **Repeatable steps:** 20°C water, stir 10 seconds so every ground is
+  wet, cover, steep 16 hours, strain through paper.
 - **Anti-bitterness secret:** never squeeze the filter. Squeezing forces
   bitter fine particles through the paper; letting it drip keeps the
   concentrate clean.
